@@ -1,0 +1,10 @@
+2026-04-01 09:20:45 ERROR Database connection failed
+2026-04-01 10:02:11 FAILED LOGIN attempt from IP 192.168.1.10
+2026-04-01 10:15:09 CRITICAL Disk space exceeded threshold
+2026-04-02 09:01:12 ERROR Unable to fetch API data
+2026-04-02 09:05:55 FAILED LOGIN attempt from IP 192.168.1.12
+2026-04-02 11:30:25 CRITICAL Server overheating detected
+2026-04-02 12:00:00 ERROR File write permission denied
+2026-04-03 14:10:05 FAILED LOGIN attempt from IP 192.168.1.15
+2026-04-03 14:25:30 ERROR Session timeout error
+2026-04-03 14:30:00 CRITICAL Network failure detected

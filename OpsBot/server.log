@@ -1,0 +1,26 @@
+2026-04-01 09:12:23 INFO User admin logged in
+2026-04-01 09:15:10 INFO File uploaded successfully
+2026-04-01 09:20:45 ERROR Database connection failed
+2026-04-01 09:25:30 INFO Scheduled backup completed
+
+2026-04-01 10:02:11 FAILED LOGIN attempt from IP 192.168.1.10
+2026-04-01 10:05:44 INFO User logout successful
+2026-04-01 10:15:09 CRITICAL Disk space exceeded threshold
+2026-04-01 10:20:17 INFO Memory usage normal
+
+2026-04-02 08:45:00 INFO System startup complete
+2026-04-02 09:01:12 ERROR Unable to fetch API data
+2026-04-02 09:05:55 FAILED LOGIN attempt from IP 192.168.1.12
+2026-04-02 09:10:33 INFO User registered successfully
+
+2026-04-02 11:30:25 CRITICAL Server overheating detected
+2026-04-02 11:45:40 INFO Cooling system activated
+2026-04-02 12:00:00 ERROR File write permission denied
+2026-04-02 12:15:22 INFO Backup completed successfully
+
+2026-04-03 14:10:05 FAILED LOGIN attempt from IP 192.168.1.15
+2026-04-03 14:20:19 INFO User password changed
+2026-04-03 14:25:30 ERROR Session timeout error
+2026-04-03 14:30:00 CRITICAL Network failure detected
+
+2026-04-03 15:00:00 INFO System running smoothly
